@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0b1020;
+  --muted: rgba(11, 16, 32, 0.62);
+
+  --primary-1: #6366f1; /* indigo */
+  --primary-2: #0ea5e9; /* sky */
+  --primary-3: #a78bfa; /* violet */
+
+  --success: #22c55e;
+  --error: #ef4444;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  /* default */
+  color-scheme: light;
+}
+
+html {
+  height: 100%;
+}
+
+/* Tie browser chrome + built-in form colors to Tailwind's class-based dark mode */
+:root.dark {
+  color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #070915;
+    --foreground: #eef2ff;
+    --muted: rgba(238, 242, 255, 0.65);
   }
+}
+
+/* When dark class is active, ensure variables also switch even if user overrides system */
+:root.dark {
+  --background: #070915;
+  --foreground: #eef2ff;
+  --muted: rgba(238, 242, 255, 0.65);
+}
+
+
+html,
+body {
+  height: 100%;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
 }
+
+/* Smooth transitions for theme changes */
+html {
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* Ensure full-page dark-mode background follows the current theme */
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+
+/* WCAG-friendly focus */
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.32);
+}
+
+@layer base {
+  h1 {
+    @apply font-extrabold tracking-tight;
+  }
+}
+
+
