@@ -68,11 +68,14 @@ export default function TopNavbar() {
             {/* Auth links */}
             <MobileAuthLinks />
 
-            {/* Dashboard/Profile/UserButton (desktop + sm+) */}
-            <TopNavbarAuthButtons />
-            <ThemeToggle />
+            {/* Desktop auth/dashboard */}
+            <div className="hidden sm:flex items-center gap-2">
+              <TopNavbarAuthButtons />
+            </div>
 
+            <ThemeToggle />
           </div>
+
 
         </div>
       </div>
