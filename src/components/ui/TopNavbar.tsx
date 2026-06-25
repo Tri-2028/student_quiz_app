@@ -4,6 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
 import TopNavbarAuthButtons from "./TopNavbarAuthButtons";
+import MobileAuthLinks from "./MobileAuthLinks";
+
+
 
 
 export default function TopNavbar() {
@@ -62,11 +65,15 @@ export default function TopNavbar() {
               </Link>
             ) : null}
 
-            {/* Dashboard link is rendered by TopNavbarAuthButtons (only once). */}
+            {/* Auth links */}
+            <MobileAuthLinks />
+
+            {/* Dashboard/Profile/UserButton (desktop + sm+) */}
             <TopNavbarAuthButtons />
             <ThemeToggle />
 
           </div>
+
         </div>
       </div>
     </header>

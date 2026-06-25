@@ -2,8 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 
-import Button from "../../src/components/ui/Button";
-import Badge from "../../src/components/ui/Badge";
+
 
 import type { QuizAttempt } from "../../src/lib/quizHistoryTypes";
 import { readQuizHistoryFromLocalStorage } from "../../src/lib/quizHistoryStorage";

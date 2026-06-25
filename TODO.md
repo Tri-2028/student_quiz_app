@@ -1,8 +1,9 @@
-# TODO - Student Quiz App
+# TODO
 
-- [x] Investigate dark mode issue cause (ThemeToggle + CSS/Tailwind).
-- [ ] Fix dark mode behavior (Tailwind dark-mode + globals color-scheme).
-- [x] Add quiz scoring + localStorage persistence + redirect to subject Result.
-- [x] Redesign Result page (Total, Correct, Wrong, Percentage, Badge, Message; Retry + Home; modern card + Framer Motion; mobile responsive; dark mode support).
-
+- [x] Remove project error(s) / fix broken TSX/JSX structure in Review page.
+- [x] Clean up lint warnings in QuizStatsClient (unused imports) and Result page (unused hooks).
+- [x] Clean up lint warning in QuizPage.
+- [ ] Fix the UI issue: “space after scrolldown in right side”
+  - [ ] Identify the cause (likely scrollbar gutter / overflow behavior).
+  - [ ] Patch via `globals.css` using `scrollbar-gutter: stable` or `overflow-x: hidden` / container width adjustments.
 

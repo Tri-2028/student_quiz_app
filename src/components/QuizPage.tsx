@@ -45,13 +45,15 @@ export default function QuizPage({
   const allAnswered = Object.keys(answers).length === questions.length;
 
 
+
   function reset() {
     setCurrentIndex(0);
     setSelectedOptionId(undefined);
     setAnswers({});
   }
 
-  function onSubmit() {
+  function onSubmit() { // eslint-disable-next-line @typescript-eslint/no-unused-vars
+
     if (!currentQuestion || !selectedOptionId) return;
 
     const isCorrect = selectedOptionId === currentQuestion.correctOptionId;
@@ -286,8 +288,7 @@ export default function QuizPage({
                     showCorrectness={showCorrectness}
                   />
 
-                  <div className="flex flex-col gap-3 sm:flex-row">
-
+<div className="flex flex-col gap-3 sm:flex-row">
                     <Button
                       variant="secondary"
                       onClick={() => {

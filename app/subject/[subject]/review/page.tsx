@@ -132,6 +132,7 @@ export default function ReviewAnswersPage() {
                   Quick jump
                 </div>
                 <div className="mt-2 grid grid-cols-6 gap-2">
+
                   {questions.map((q, idx) => {
                     const isActive = idx === currentIndex;
                     return (
@@ -153,6 +154,7 @@ export default function ReviewAnswersPage() {
                 </div>
               </div>
             ) : null}
+
           </section>
 
           {/* Question Review */}
